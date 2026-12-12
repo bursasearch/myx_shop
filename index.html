@@ -132,17 +132,6 @@
         .nav-card.ai-transcribe:hover { box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4); transform: translateY(-3px); }
         .nav-card.ai-transcribe h3 { color: #60a5fa; }
 
-        .oil-recycle-card { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); border-radius: 12px; padding: 22px; margin: 25px 0; color: #ffffff; box-shadow: 0 4px 15px rgba(56, 239, 125, 0.3); border-left: 6px solid #f1c40f; }
-        .oil-recycle-card .header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
-        .oil-recycle-card .header .icon { font-size: 28px; }
-        .oil-recycle-card .header h3 { margin: 0; font-size: 20px; color: #ffffff; font-weight: 700; }
-        .oil-recycle-card .desc { font-size: 15px; line-height: 1.6; margin-bottom: 12px; background: rgba(0,0,0,0.15); padding: 10px 14px; border-radius: 8px; }
-        .oil-recycle-card .tags { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; margin-bottom: 15px; }
-        .oil-recycle-card .tags span { background: rgba(255,255,255,0.25); padding: 5px 12px; border-radius: 20px; font-weight: 600; }
-        .oil-recycle-card .cta-box { text-align: center; background: #ffffff; padding: 12px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-        .oil-recycle-card .cta-box p { margin: 0 0 6px 0; color: #2d3748; font-size: 14px; font-weight: 700; }
-        .oil-recycle-card .cta-box .whatsapp-btn { display: inline-block; background: #25D366; color: white; text-decoration: none; padding: 8px 20px; border-radius: 25px; font-weight: bold; font-size: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); transition: transform 0.2s, box-shadow 0.2s; }
-        .oil-recycle-card .cta-box .whatsapp-btn:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4); }
         .verify-link { display: inline-block; background: #667eea; color: white; padding: 8px 20px; border-radius: 20px; margin-top: 15px; text-decoration: none; transition: background 0.3s, transform 0.2s; }
         .verify-link:hover { background: #5a67d8; transform: translateY(-2px); }
         .section-label { text-align: center; margin: 30px 0 15px 0; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
@@ -165,10 +154,8 @@
             h1 { font-size: 20px; }
             .sejati-card { padding: 16px; }
             .sejati-card .status-detail { flex-direction: column; gap: 8px; }
-            .oil-recycle-card .header h3 { font-size: 16px; }
-            .oil-recycle-card .tags span { font-size: 12px; }
         }
-        @media print { .ga-buttons, .ga-status-box, .timezone-box, .sejati-card, .b40-section, .oil-recycle-card { display: none; } }
+        @media print { .ga-buttons, .ga-status-box, .timezone-box, .sejati-card, .b40-section, .service-notice-card { display: none; } }
     </style>
 </head>
 <body>
@@ -232,18 +219,30 @@
         </div>
     </div>
 
-    <!-- 废油回收卡片 -->
-    <div class="oil-recycle-card">
-        <div class="header"><span class="icon">🛢️💰</span><h3>馬六甲餐飲業 / 熟食小販：炸油廢油高價換現金！</h3></div>
-        <div class="desc">📢 <strong>炒過菜、炸過食物的廢食用油（Minyak Masak Terpakai）別倒掉！</strong><br>我們在馬六甲本地提供回收服務，將廢油提煉為環保生物柴油（BPD100）。變廢為寶，為您的店家增加額外收入！</div>
-        <div class="tags"><span>✅ 馬六甲市區/周邊上門收油</span><span>✅ 公道秤重 · 現金即時結算</span><span>🌱 環保再生 · 支持本地綠色技術</span></div>
-        <div class="cta-box">
-            <p>📞 馬上聯繫預約收油（WhatsApp / Call）</p>
-            <a href="https://wa.me/60196819069?text=Myx%20Shop%2C%20%E6%88%91%E6%9C%89%E9%A3%9F%E7%94%A8%E6%84%9F%E6%B2%B9%2F%E5%B7%A5%E6%A5%AD%E5%BA%9F%E6%B2%B9%3B%20%E8%AF%B7%E5%88%B0%E6%88%91%E7%9A%84%E6%AA%94%E5%8F%A3%2F%E9%A4%90%E9%A4%A8%2F%E5%B7%A5%E5%BB%A0%E6%9D%A5%E5%9B%9E%E6%94%B6%EF%BC%81" 
-               target="_blank" rel="noopener" class="whatsapp-btn">
-               💬 WhatsApp 立即聯繫回收
+    <!-- 服务调整通知 (替换废油卡片) -->
+    <div class="service-notice-card" style="background-color: #fff3e0; border: 3px solid #ff9800; border-radius: 12px; padding: 20px; margin: 25px 0; text-align: center; box-shadow: 0 4px 15px rgba(255, 152, 0, 0.2);">
+        <h2 style="color: #e65100; font-size: 22px; margin-top: 0;">🛠️ 服务调整通知</h2>
+        <p style="font-size: 16px; color: #333; line-height: 1.6; margin-bottom: 15px;">
+            因家属紧急医疗安排，目前<strong>仅接受 WhatsApp 预约</strong>。<br>
+            <span style="color: #d32f2f; font-weight: bold;">废食用油 (UCO) 暂停回收</span>。
+        </p>
+        <hr style="border: 0; border-top: 1px solid #ffcc80; margin: 15px 0;">
+        <div style="text-align: left; font-size: 15px; color: #444; line-height: 1.8; display: inline-block;">
+            <p style="margin: 5px 0;">✅ <strong>目前可收：</strong>旧报纸、旧电脑、汽车电瓶（视数量/距离）</p>
+            <p style="margin: 5px 0;">📍 <strong>服务范围：</strong>马六甲市方圆 5 公里内</p>
+            <p style="margin: 5px 0;">⏰ <strong>上门时间：</strong>周一至五，早上 10:00 - 中午 12:00</p>
+        </div>
+        <div style="margin-top: 20px;">
+            <!-- ⚠️ 请修改下面的 60123456789 为您真实的 WhatsApp 号码 -->
+            <a href="https://wa.me/60196819069?text=你好，我想预约上门回收。%0A物品：%0A大概数量：%0A地区：%0A期望时间：" 
+               target="_blank" 
+               style="display: inline-block; background-color: #25D366; color: #ffffff; padding: 12px 25px; font-size: 16px; font-weight: bold; text-decoration: none; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                💬 WhatsApp 预约回收
             </a>
         </div>
+        <p style="font-size: 13px; color: #777; margin-top: 15px; margin-bottom: 0;">
+            *若时间不便，请先 WhatsApp 询问，需视顺路情况而定。感谢体谅。
+        </p>
     </div>
 
     <!-- 传统服务分类 -->
@@ -269,21 +268,19 @@
 
     <!-- 商业服务分类 -->
     <div class="section-label"><h2>🏪 商业与服务</h2></div>
-    <div class="nav-grid"> <!-- 這裡補上了 nav-grid 的開頭 -->
+    <div class="nav-grid">
         <a href="docs/products.html" class="nav-card" data-section="聯盟商店"><h3>🛒 聯盟商店</h3><p>熱門產品推薦與優惠</p></a>
         <a href="docs/vehicles.html" class="nav-card" data-section="二手車輛"><h3>🚗 二手車輛</h3><p>車輛資訊與市場分析</p></a>
         <a href="docs/real-estate.html" class="nav-card" data-section="房地產代理"><h3>🏠 房地產代理</h3><p>專業房地產服務與物業資訊</p></a>
         
-        <!-- ★★★ 新增：AI 語音轉寫服務 (方案一) ★★★ -->
         <a href="transcribe.html" class="nav-card ai-transcribe" data-section="AI語音轉寫">
             <h3>🎙️ AI 語音轉寫服務</h3>
             <p>錄音轉文字 · 免費試用 10 秒 · 專業人工校對</p>
             <span style="display:inline-block; background: #3b82f6; color: white; padding: 2px 10px; border-radius: 20px; font-size: 11px; font-weight: bold; margin-top: 8px;">🔥 新服務上線</span>
         </a>
 
-        <!-- 电脑翻新与捐赠 (整合动画&标签) -->
         <a href="docs/refurbished.html" class="nav-card" data-section="电脑翻新与捐赠"><h3>🖥️ 电脑翻新与捐赠</h3><p>回收旧电脑 · 翻新转赠 · 帮助社区</p></a>
-    </div> <!-- 這裡補上了 nav-grid 的結尾 -->
+    </div>
 
     <!-- ========== 关于我们 ========== -->
     <div class="section-label"><h2>❤️ 关于我们</h2></div>
@@ -365,7 +362,8 @@
                 }
             });
         });
-        const waBtn = document.querySelector('.oil-recycle-card .whatsapp-btn');
+        // 已将追踪类名更新为 service-notice-card
+        const waBtn = document.querySelector('.service-notice-card .whatsapp-btn');
         if (waBtn) {
             waBtn.addEventListener('click', function(e) {
                 if (typeof gtag === 'function') gtag('event', 'oil_recycle_whatsapp_click', { event_category: 'Business_Service', event_label: '废油回收_WhatsApp联系', service: '废食用油回收' });
